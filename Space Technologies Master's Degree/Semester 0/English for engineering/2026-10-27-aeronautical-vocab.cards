@@ -1,0 +1,382 @@
+// @id 01M6EZM1JEQY7J9YB404PXN0SB model=basic-example
+q: What is **lift**?
+a: The aerodynamic force acting perpendicular to the oncoming airflow; in level flight it points upward and balances the aircraft's weight.
+
+// @id 01M6EZM1JER4VJEYQ01RVV83KT model=basic-example
+q: What is **siła nośna** in English?
+a: Lift
+
+// @id 01M6EZM1JE7TE0GM4KQKMTHGRW model=basic-example
+q: What is **drag**?
+a: The aerodynamic force acting in the direction of the oncoming airflow, resisting the aircraft's motion through the air.
+
+// @id 01M6EZM1JE814FPJVCXF7MWX0J model=basic-example
+q: What is **opór aerodynamiczny** in English?
+a: Drag
+
+// @id 01M6EZM1JEH063H54DF62KP8AP model=basic-example
+q: What is **thrust**?
+a: The forward force produced by the aircraft's propulsion system (engines or propellers).
+
+// @id 01M6EZM1JENFA3G8178B6BMTBH model=basic-example
+q: What is **ciąg** in English?
+a: Thrust
+
+// @id 01M6EZM1JEEN2WK2AHJNV58V6M model=basic-example
+q: What is **weight (gravity)**?
+a: The downward force due to gravity acting on the aircraft's mass.
+
+// @id 01M6EZM1JETH5EXBVSJSBCWVQF model=basic-example
+q: What is **ciężar (grawitacja)** in English?
+a: Weight (gravity)
+
+// @id 01M6EZM1JEBCCFWYXG3SPEB4C1 model=basic-example
+q: What is the **angle of attack**?
+a: The angle between the wing's chord line and the direction of the oncoming airflow.
+
+// @id 01M6EZM1JEA687K68MWM82HKTB model=basic-example
+q: What is **kąt natarcia** in English?
+a: Angle of attack
+
+// @id 01M6EZM1JEDX14M7XFAFV9AXDM model=basic-example
+q: What is **airflow**?
+a: The movement of air around an object, such as a wing or fuselage.
+
+// @id 01M6EZM1JEY129GG31RKE3SJYZ model=basic-example
+q: What is **przepływ powietrza** in English?
+a: Airflow
+
+// @id 01M6EZM1JEH35K2N6MVWSYYTAK model=basic-example
+q: What is **turbulence**?
+a: Irregular, chaotic air movement that affects stability.
+
+// @id 01M6EZM1JER5J3GRETB8T39P75 model=basic-example
+q: What is **turbulencja** in English?
+a: Turbulence
+
+// @id 01M6EZM1JE8E10AGQ8JRR7A5RZ model=basic-example
+q: What is a **streamlined shape**?
+a: A shape that lets air flow smoothly around it, reducing drag.
+
+// @id 01M6EZM1JEQ9KV7BK9BH0JDSRN model=basic-example
+q: What is **opływowy kształt** in English?
+a: Streamlined shape
+
+// @id 01M6EZM1JE888FK2XFNWK3GBF6 model=basic-example
+q: What is **wing span**?
+a: The distance from one wingtip to the other.
+
+// @id 01M6EZM1JEAVQS1Y2EM4QJ4550 model=basic-example
+q: What is **rozpiętość skrzydeł** in English?
+a: Wing span
+
+// @id 01M6EZM1JE65K4SKVR71SSFPW7 model=basic-example
+q: What is the **lift-to-drag ratio**?
+a: The ratio of lift to drag; a measure of aerodynamic efficiency.
+e: A high lift-to-drag ratio means the aircraft can glide farther and cruise with lower fuel consumption.
+
+// @id 01M6EZM1JEN2XYZDJJCXKBJHJW model=basic-example
+q: What is **stosunek siły nośnej do oporu** in English?
+a: Lift-to-drag ratio
+
+// @id 01M6EZM1JER809JKYGSB38ZQBN model=basic-example
+q: What is the **center of gravity (CG)**?
+a: The point at which the aircraft's weight can be considered to act and about which it balances.
+e: Improper loading can shift the center of gravity and affect the aircraft's stability.
+
+// @id 01M6EZM1JEE4701XWWEHF80PZG model=basic-example
+q: What is **środek ciężkości** in English?
+a: Center of gravity (CG)
+
+// @id 01M6EZM1JEBCTNS9Y8FNRE2X7Z model=basic-example
+q: What is the **center of pressure**?
+a: The point where the resultant aerodynamic force acts on a body, such as the lift on a wing.
+
+// @id 01M6EZM1JEY4C74DPZH4JZG0K7 model=basic-example
+q: What is **środek parcia** in English?
+a: Center of pressure
+
+// @id 01M6EZM1JET8CKTN176Z8Z27G3 model=basic-example
+q: What is **pitch**?
+a: Rotation of the aircraft's nose up or down, about the lateral axis.
+
+// @id 01M6EZM1JEMC81H74Y3AVG5W9G model=basic-example
+q: What is **pochylenie (ruch w górę lub w dół)** in English?
+a: Pitch
+
+// @id 01M6EZM1JERKBY5TMY2JA2MK4R model=basic-example
+q: What is **yaw**?
+a: Rotation of the aircraft's nose left or right, about the vertical axis.
+
+// @id 01M6EZM1JEX75XXYYHC9RTQJ9R model=basic-example
+q: What is **odchylenie (ruch w bok)** in English?
+a: Yaw
+
+// @id 01M6EZM1JER8FPP2G2JRKR6853 model=basic-example
+q: What is **roll**?
+a: Rotation that tilts the wings from side to side, about the longitudinal axis.
+
+// @id 01M6EZM1JEM8NAGPFNY456ZWM7 model=basic-example
+q: What is **przechylenie (ruch wokół osi podłużnej)** in English?
+a: Roll
+
+// @id 01M6EZM1JEG5TE1FJ6DAMSZG7X model=basic-example
+q: What is a **stall**?
+a: A sudden loss of lift caused by exceeding the critical angle of attack, when the airflow separates from the wing.
+e: If the pilot increases the angle of attack too much, the wings may stall and the aircraft can lose altitude.
+
+// @id 01M6EZM1JEQPZEZ4P5YD8GVW89 model=basic-example
+q: What is **przeciągnięcie** in English?
+a: Stall
+
+// @id 01M6EZM1JEXK5WQDH548TH40E1 model=basic-example
+q: What is the **Mach number**?
+a: The ratio of an object's speed to the local speed of sound.
+
+// @id 01M6EZM1JENYVC23MQNTTH1ZCP model=basic-example
+q: What is **liczba Macha** in English?
+a: Mach number
+
+// @id 01M6EZM1JEBM4J91EP27NN5D2S model=basic-example
+q: What is the **Reynolds number**?
+a: A dimensionless ratio of inertial to viscous forces in a fluid, used to predict whether flow will be laminar or turbulent.
+e: The Reynolds number helps predict whether airflow will be laminar or turbulent.
+
+// @id 01M6EZM1JE59WX4CCPCXS6J7J2 model=basic-example
+q: What is **liczba Reynoldsa** in English?
+a: Reynolds number
+
+// @id 01M6EZM1JE87FZVG9J64WXE3ET model=basic-example
+q: What is the **boundary layer**?
+a: A thin layer of air next to the aircraft's surface where viscous friction slows the flow.
+e: Engineers study the boundary layer to reduce drag and improve fuel efficiency.
+
+// @id 01M6EZM1JE6BVZCMSYVQMZT2FF model=basic-example
+q: What is **warstwa przyścienna/warstwa graniczna** in English?
+a: Boundary layer
+
+// @id 01M6EZM1JEQMBH1TD1SKW3Y9QD model=basic-example
+q: What is **laminar flow**?
+a: Smooth, orderly air movement in parallel layers over a surface.
+
+// @id 01M6EZM1JEE87C65MV5KHX4721 model=basic-example
+q: What is **przepływ laminarny** in English?
+a: Laminar flow
+
+// @id 01M6EZM1JE9B9XKB8V0F4454RE model=basic-example
+q: What is **turbulent flow**?
+a: Chaotic, irregular air movement with eddies and mixing, which increases skin-friction drag.
+
+// @id 01M6EZM1JE170S1N1Z9GXXN2BA model=basic-example
+q: What is **przepływ turbulentny** in English?
+a: Turbulent flow
+
+// @id 01M6EZM1JE1YRS5WE9GQ4EVPHZ model=basic-example
+q: What is **propulsion**?
+a: The system that produces thrust (e.g., jet or propeller).
+
+// @id 01M6EZM1JEWGXW3A69P791FWSF model=basic-example
+q: What is **napęd** in English?
+a: Propulsion
+
+// @id 01M6EZM1JEXVV2K9D1JJ6WYA8P model=basic-example
+q: What is a **jet stream**?
+a: A narrow, high-speed air current in the upper atmosphere.
+
+// @id 01M6EZM1JE0JA54N3G491NPP49 model=basic-example
+q: What is **prąd strumieniowy** in English?
+a: Jet stream
+
+// @id 01M6EZM1JE08Z4CV06NC6E1EAW model=basic-example
+q: What is the **flight envelope**?
+a: The limits of speed, altitude, and forces an aircraft can safely handle.
+e: Every aircraft has a flight envelope that defines its maximum speed, altitude, and load limits.
+
+// @id 01M6EZM1JE5SFPQQCPJP4MR9B1 model=basic-example
+q: What is **zakres parametrów lotu/obwiednia lotu** in English?
+a: Flight envelope
+
+// @id 01M6EZM1JEG8NZ66C43J85206M model=basic-example
+q: What is **stability**?
+a: The ability of an aircraft to maintain steady flight or return to it after a disturbance.
+
+// @id 01M6EZM1JESKQKN93QC3TNTR3C model=basic-example
+q: What is **stateczność** in English?
+a: Stability
+
+// @id 01M6EZM1JEDZSQ81PPD5GXGPSH model=basic-example
+q: What are **control surfaces**?
+a: Movable parts (rudder, elevators, ailerons) used to steer the aircraft.
+
+// @id 01M6EZM1JEX4WVMZNBVK5N3SS4 model=basic-example
+q: What is **powierzchnie sterowe** in English?
+a: Control surfaces
+
+// @id 01M6EZM1JETMWBSYFJQWV00ZJR model=basic-example
+q: What is the **drag coefficient (Cd)**?
+a: A dimensionless number describing an object's aerodynamic drag, normalised by dynamic pressure and reference area.
+
+// @id 01M6EZM1JE0NM8G9BW97VBXVSY model=basic-example
+q: What is **współczynnik oporu** in English?
+a: Drag coefficient (Cd)
+
+// @id 01M6EZM1JEYZSQ2M10DZD2V01G model=basic-example
+q: What is the **lift coefficient (Cl)**?
+a: A dimensionless number describing how much lift a surface generates at a given angle of attack, normalised by dynamic pressure and reference area.
+
+// @id 01M6EZM1JEKNKP45FB8C5X1GQW model=basic-example
+q: What is **współczynnik siły nośnej** in English?
+a: Lift coefficient (Cl)
+
+// @id 01M6EZM1JE9K3ABTABX31GNY8H model=basic-example
+q: What is **flight dynamics**?
+a: The study of motion, forces, and stability in flight.
+
+// @id 01M6EZM1JE9J6B7K6KGBG37442 model=basic-example
+q: What is **dynamika lotu** in English?
+a: Flight dynamics
+
+// @id 01M6EZM1JED71K7C0EYT6Q8WGS model=basic-example
+q: What is **thrust vectoring**?
+a: Controlling direction by changing the angle of engine thrust.
+e: Some modern fighter jets use thrust vectoring to perform sharp turns and vertical climbs.
+
+// @id 01M6EZM1JES2MFEYDQWTVQA21N model=basic-example
+q: What is **wektorowanie ciągu** in English?
+a: Thrust vectoring
+
+// @id 01M6EZM1JEMJCM0PBXXC1RP8QZ model=basic-example
+q: What does **supersonic** mean?
+a: Faster than the speed of sound (Mach > 1).
+
+// @id 01M6EZM1JEXZAK2WT1DD00B3SG model=basic-example
+q: What is **ponaddźwiękowy** in English?
+a: Supersonic
+
+// @id 01M6EZM1JE915GPRA2BSVWCNDQ model=basic-example
+q: What does **subsonic** mean?
+a: Slower than the speed of sound (Mach < 1).
+
+// @id 01M6EZM1JEPF80TC0EZXWND7MB model=basic-example
+q: What is **poddźwiękowy** in English?
+a: Subsonic
+
+// @id 01M6EZM1JE45RMDS026SWJZWTX model=basic-example
+q: What is **lift distribution**?
+a: How lift varies along the wing span.
+
+// @id 01M6EZM1JE2JEN694RS7QGZ220 model=basic-example
+q: What is **rozkład siły nośnej** in English?
+a: Lift distribution
+
+// @id 01M6EZM1JEPS6NJS681T22AD2J model=basic-example
+q: What is the **fuselage**?
+a: The main body of an aircraft; holds the cockpit, passengers, and cargo.
+
+// @id 01M6EZM1JEMMHN6PKDBVY8EBRF model=basic-example
+q: What is **kadłub** in English?
+a: Fuselage
+
+// @id 01M6EZM1JEA7BX75W0QEX7XTP5 model=basic-example
+q: What is the **cockpit**?
+a: The area where the pilots control the aircraft.
+
+// @id 01M6EZM1JE2RFBN402K1WZ4G1C model=basic-example
+q: What is **kabina pilotów** in English?
+a: Cockpit
+
+// @id 01M6EZM1JEC5YH8E4W7QW8299G model=basic-example
+q: What is **landing gear**?
+a: The equipment that supports the aircraft during takeoff, landing, and while on the ground.
+
+// @id 01M6EZM1JEGPEYQ3W0989KGW7N model=basic-example
+q: What is **podwozie** in English?
+a: Landing gear
+
+// @id 01M6EZM1JECJT4K8PGZX93HQ4S model=basic-example
+q: What is the **tail (empennage)**?
+a: The rear assembly of an aircraft, including the stabilizers, rudder, and elevator; it stabilizes the aircraft and controls pitch and yaw.
+
+// @id 01M6EZM1JEGVG2N2WBFSFMWCMW model=basic-example
+q: What is **ogon/usterzenie** in English?
+a: Tail (empennage)
+
+// @id 01M6EZM1JE2T8P2ZVSA1WNXWK8 model=basic-example
+q: What are **flaps**?
+a: Movable surfaces on the wings' trailing edges that increase lift or drag during takeoff and landing.
+
+// @id 01M6EZM1JE4P7WNTSBAJTWEWVG model=basic-example
+q: What is **klapy** in English?
+a: Flaps
+
+// @id 01M6EZM1JEY9AYAC57RFYY0CKX model=basic-example
+q: What are **ailerons**?
+a: Movable surfaces near the wingtips that control roll (tilting side to side).
+
+// @id 01M6EZM1JEJQXX0YS439YMGWAZ model=basic-example
+q: What is **lotki** in English?
+a: Ailerons
+
+// @id 01M6EZM1JEHZ1E5Z3ACYBCP63H model=basic-example
+q: What is the **rudder**?
+a: The movable surface on the vertical tail that controls yaw (left-right movement of the nose).
+
+// @id 01M6EZM1JEEZP4S6DFBQ17N5KW model=basic-example
+q: What is **ster kierunku** in English?
+a: Rudder
+
+// @id 01M6EZM1JEQA8DXEKZB6T11KK3 model=basic-example
+q: What is the **elevator**?
+a: The movable surface on the horizontal tail that controls pitch (up-down movement of the nose).
+
+// @id 01M6EZM1JERJAM9D65GE2TV0CF model=basic-example
+q: What is **ster wysokości** in English?
+a: Elevator
+
+// @id 01M6EZM1JEX3YM74190WSQG9VC model=basic-example
+q: What are **main rotor blades**?
+a: The rotating blades that provide lift and thrust, allowing a helicopter to hover and move.
+
+// @id 01M6EZM1JE1JZST5NV6Z80ESP1 model=basic-example
+q: What is **łopaty wirnika głównego** in English?
+a: Main rotor blades
+
+// @id 01M6EZM1JE3SZT1DK2JKG70JNW model=basic-example
+q: What is the **tail rotor**?
+a: The small rotor at a helicopter's tail that counteracts the torque from the main rotor and controls yaw.
+
+// @id 01M6EZM1JE7EFS5JBCKYBQXN8F model=basic-example
+q: What is **wirnik ogonowy** in English?
+a: Tail rotor
+
+// @id 01M6EZM1JE4FP7KM37D396BW7D model=basic-example
+q: What are **landing skids**?
+a: Fixed runners, used instead of wheels, that help a helicopter land safely and stay stable on the ground.
+
+// @id 01M6EZM1JEW2MH04D2QNA63NVA model=basic-example
+q: What is **płozy/podwozie płozowe** in English?
+a: Landing skids
+
+// @id 01M6EZM1JEKYZF05PR2SH6ENWK model=basic-example
+q: What is the **transmission**?
+a: The system that transfers power from a helicopter's engine to its rotors.
+
+// @id 01M6EZM1JE87EY78WJ1JKT939D model=basic-example
+q: What is **przekładnia** in English?
+a: Transmission
+
+// @id 01M6EZM1JEHC2N5TWQVD7F6YYP model=basic-example
+q: What is the **tail boom**?
+a: The structure that connects a helicopter's fuselage with the tail rotor.
+
+// @id 01M6EZM1JE1TER47QD7E2S9FN4 model=basic-example
+q: What is **belka ogonowa** in English?
+a: Tail boom
+
+// @id 01M6EZM1JEHDHD5FFZ6QTMXNMM model=basic-example
+q: What is the **swashplate**?
+a: The mechanism that transfers pilot control inputs to the rotor blades, changing their pitch.
+
+// @id 01M6EZM1JE1XTSY1EK1WN45C0D model=basic-example
+q: What is **tarcza sterująca** in English?
+a: Swashplate
