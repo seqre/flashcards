@@ -37,7 +37,6 @@ e: It is named after Joseph Henry.
 // @id 01M4BWQCJFZ97FA1YC1P6H224Q model=basic-example
 q: What does the henry (H) unit and one of it
 a: The inductance of an electric circuit is one unit when an electric current that is changing at one ampere per second results in an electromotive force of one volt across the inductor.
- represent?
 
 // @id 01M49AZX6SSM6KHD4D6QEBDHXN model=basic-example
 q: What is the relation between volt, ampere, and ohm?

@@ -3,7 +3,7 @@ q: A ==period== on the periodic table is a row of chemical elements. All element
 e: Each next element in a period has one more proton and is less metallic than its predecessor.
 
 // @id 01M6C7PKMZ74T4MTTPHA0Z1BFN model=cloze
-q: A ==group== on the periodic table is a column of chemical elements. Elements in the same group usually have similar properties, because they ==have the same number of electrons in the outermost electron shell==.
+q: A ==group== on the periodic table is a column of chemical elements. Elements in the same column usually have similar properties, because they ==have the same number of electrons in the outermost electron shell==.
 
 // @id 01M7HZYCTNBMZGDZZGV8Q20HNR model=basic-example
 q: Why are chemical bonds formed?

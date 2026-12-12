@@ -1,5 +1,5 @@
-// @id 01M5QNKSEZY63H5MHS5DZS98JH model=cloze
 // TODO: zapis tolerancji
+// @id 01M5QNKSEZY63H5MHS5DZS98JH model=cloze
 q: ==Natural frequency (also called eigenfrequency or resonance frequency)== is the rate at which an oscillatory system vibrates on its own, in the absence of any external driving or damping force. It is an inherent property of the system, determined by its physical characteristics.
 
 // @id 01M5QNKSEZVN0HVGY46VGBFHZ2 model=cloze
@@ -71,6 +71,6 @@ e: It quantifies how strongly a material resists deformation when layers are pus
 [image:media/shear-modulus.svg]
 
 // @id 01M5QNKSEZZACGCM5GCJ9VCZN8 model=cloze
-q: ==Poisson's ratio ($\varv$)== is the ratio of transverse (lateral/x) strain to axial (y) strain when a material is loaded elastically.
+q: ==Poisson's ratio ($v$)== is the ratio of transverse (lateral/x) strain to axial (y) strain when a material is loaded elastically.
 e: It is a dimensionless scalar and typically negative in sign convention, though the magnitude is usually reported as positive for ordinary materials.
 [image:media/poisson-ratio.svg]
