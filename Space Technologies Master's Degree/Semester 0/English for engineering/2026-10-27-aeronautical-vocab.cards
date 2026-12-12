@@ -17,11 +17,12 @@ a: The downward force due to gravity acting on the aircraft's mass.
 // @id 01M6EZM1JEBCCFWYXG3SPEB4C1 model=basic-example
 q: What is the **angle of attack**?
 a: The angle between the wing's chord line and the direction of the oncoming airflow.
-// TODO: add image
+e: [image:media/angle-of-attack.png]
 
 // @id 01M6EZM1JEA687K68MWM82HKTB model=basic-example
 q: What is **kąt natarcia** in English?
 a: Angle of attack
+e: [image:media/angle-of-attack.png]
 
 // @id 01M6EZM1JEDX14M7XFAFV9AXDM model=basic-example
 q: What is **airflow**?
@@ -80,29 +81,32 @@ a: Center of pressure
 // @id 01M6EZM1JET8CKTN176Z8Z27G3 model=basic-example
 q: What is **pitch**?
 a: Rotation of the aircraft's nose up or down, about the lateral axis.
-// TODO: add image
+e: [image:media/pitch-yaw-roll.jpg]
 
 // @id 01M6EZM1JEMC81H74Y3AVG5W9G model=basic-example
 q: What is **pochylenie (ruch w górę lub w dół)** in English?
 a: Pitch
+e: [image:media/pitch-yaw-roll.jpg]
 
 // @id 01M6EZM1JERKBY5TMY2JA2MK4R model=basic-example
 q: What is **yaw**?
 a: Rotation of the aircraft's nose left or right, about the vertical axis.
-// TODO: add image
+e: [image:media/pitch-yaw-roll.jpg]
 
 // @id 01M6EZM1JEX75XXYYHC9RTQJ9R model=basic-example
 q: What is **odchylenie (ruch w bok)** in English?
 a: Yaw
+e: [image:media/pitch-yaw-roll.jpg]
 
 // @id 01M6EZM1JER8FPP2G2JRKR6853 model=basic-example
 q: What is **roll**?
 a: Rotation that tilts the wings from side to side, about the longitudinal axis.
-// TODO: add image
+e: [image:media/pitch-yaw-roll.jpg]
 
 // @id 01M6EZM1JEM8NAGPFNY456ZWM7 model=basic-example
 q: What is **przechylenie (ruch wokół osi podłużnej)** in English?
 a: Roll
+e: [image:media/pitch-yaw-roll.jpg]
 
 // @id 01M6EZM1JEG5TE1FJ6DAMSZG7X model=basic-example
 q: What is a **stall**?
@@ -252,38 +256,42 @@ a: Tail (empennage)
 // @id 01M6EZM1JE2T8P2ZVSA1WNXWK8 model=basic-example
 q: What are **flaps**?
 a: Movable surfaces on the wings' trailing edges that increase lift or drag during takeoff and landing.
-// TODO: add image
+e: [image:media/control-surfaces.avif]
 
 // @id 01M6EZM1JE4P7WNTSBAJTWEWVG model=basic-example
 q: What is **klapy** in English?
 a: Flaps
+e: [image:media/control-surfaces.avif]
 
 // @id 01M6EZM1JEY9AYAC57RFYY0CKX model=basic-example
 q: What are **ailerons**?
 a: Movable surfaces near the wingtips that control roll (tilting side to side).
-// TODO: add image
+e: [image:media/control-surfaces.avif]
 
 // @id 01M6EZM1JEJQXX0YS439YMGWAZ model=basic-example
 q: What is **lotki** in English?
 a: Ailerons
+e: [image:media/control-surfaces.avif]
 
 // @id 01M6EZM1JEHZ1E5Z3ACYBCP63H model=basic-example
 q: What is the **rudder**?
 a: The movable surface on the vertical tail that controls yaw (left-right movement of the nose).
-// TODO: add image
+e: [image:media/control-surfaces.avif]
 
 // @id 01M6EZM1JEEZP4S6DFBQ17N5KW model=basic-example
 q: What is **ster kierunku** in English?
 a: Rudder
+e: [image:media/control-surfaces.avif]
 
 // @id 01M6EZM1JEQA8DXEKZB6T11KK3 model=basic-example
 q: What is the **elevator**?
 a: The movable surface on the horizontal tail that controls pitch (up-down movement of the nose).
-// TODO: add image
+e: [image:media/control-surfaces.avif]
 
 // @id 01M6EZM1JERJAM9D65GE2TV0CF model=basic-example
 q: What is **ster wysokości** in English?
 a: Elevator
+e: [image:media/control-surfaces.avif]
 
 // @id 01M6EZM1JEX3YM74190WSQG9VC model=basic-example
 q: What are **main rotor blades**?
