@@ -1,1 +1,55 @@
-// TODO
+// @id 01MA51PD97HC0GT377118D1AGA model=basic-example
+q: Center of mass is...
+a: The mass-weighted average position of a system: heavier parts pull it closer.
+e: It doesn't have to lie on the material, e.g. the center of a ring.
+
+// @id 01MA51PD97T71YF5FHYSNQRFQ4 model=basic-example
+q: Center of mass of a system of particles is...
+a: $$\boldsymbol{R}_{CM} = \frac{\sum_i m_i \boldsymbol{r}_i}{M}, \quad M = \sum_i m_i$$
+
+// @id 01MA51PD9789PAZKNT5VHS4WBJ model=basic-example
+q: Center of mass of a continuous body is...
+a: $$\boldsymbol{R}_{CM} = \frac{1}{M}\int \boldsymbol{r}\,dm, \quad M = \int dm$$
+
+// @id 01MA51PD97YPS73KA396FP7E7K model=cloze
+q: Mass element $dm$ of a wire is ==$\lambda\,d\ell$==, of a lamina (thin plate) ==$\sigma\,dA$== and of a volume ==$\rho\,dV$==.
+e: $\lambda$ in kg/m, $\sigma$ in kg/m², $\rho$ in kg/m³.
+
+// @id 01MA51PD97TETJ8Z2HHE9D1D42 model=basic-example
+q: Impulse is...
+a: The total push a force gives over a time interval: how much it changes an object's momentum.
+e: A small force acting for a long time can give the same impulse as a big force acting briefly.
+
+// @id 01MA51PD97A22PRHVJBVXC9XY2 model=basic-example
+q: Impulse is defined as...
+a: $$\boldsymbol{J} = \int_{t_i}^{t_f} \boldsymbol{F}_{net}\,dt$$
+e: Unit: N·s = kg·m/s. It's the area under the force–time graph.
+
+// @id 01MA51PD97CR9CWKH248C4YFQE model=basic-example
+q: Impulse–momentum theorem states that...
+a: $$\boldsymbol{J} = \boldsymbol{p}_f - \boldsymbol{p}_i = \Delta\boldsymbol{p}$$
+
+// @id 01MA51PD97ZAC01SYPQWJPZZMM model=basic-example
+q: Impulse in SI units is equal to..
+a: Force times time (newton times second [$N*s$])
+e: In SI base units it's equal to $kg*\frac{m}{s}$, the same as momentum
+
+// @id 01MA51PD97NT7MNMK3P48AQ4V7 model=basic-example
+q: Momentum in SI units is equal to..
+a: Mass times velocity (kilogram times metre per second [$kg*\frac{m}{s}$])
+
+// @id 01MA51PD97CAEH9JZ1KJZMWK35 model=basic-example
+q: Total momentum of a system is...
+a: $$\boldsymbol{P} = \sum_i m_i\boldsymbol{v}_i = M\boldsymbol{V}_{CM}$$
+
+// @id 01MA51PD973XXK6JSCP4ETRPRH model=basic-example
+q: Change in total momentum of a system is...
+a: $$\Delta\boldsymbol{P} = \boldsymbol{P}_f - \boldsymbol{P}_i = \boldsymbol{J}_{ext}$$
+The impulse of external forces only.
+e: Internal forces cancel in pairs (Newton's third law).
+
+// @id 01MA51PD97WR0M8GW2TT5CRDKW model=basic-example
+q: Momentum of a system is conserved when...
+a: The net external impulse is zero:
+$$\boldsymbol{P}_i = \boldsymbol{P}_f$$
+e: It can hold for one component only, e.g. horizontal momentum when only vertical forces act.
