@@ -1,4 +1,26 @@
-// TODO
-// annealing
-// creep resistance
-// quenching
+// @id 01MA4YTJG0MH714XNHNZD8GYH6 model=basic-example
+q: What is **annealing**?
+a: A heat treatment: the metal is heated to a set temperature, held there, then cooled **slowly**. It relieves internal stresses, softens the metal and makes it more ductile.
+e: The opposite of quenching: slow cooling vs fast cooling.
+
+// @id 01MA4YTJG02YDZWNM1BGJE5ZB0 model=basic-example
+q: What is **wyżarzanie** in English?
+a: Annealing
+
+// @id 01MA4YTJG0Q8A4XXZKY3NGTPM0 model=basic-example
+q: What is **creep resistance**?
+a: A material's ability to resist **creep**: slow, permanent deformation under a constant load over a long time, especially at high temperature.
+e: Key for parts that are hot and loaded for long periods, e.g. turbine blades and rocket engine parts.
+
+// @id 01MA4YTJG0KD81R686KMVKEBD5 model=basic-example
+q: What is **odporność na pełzanie** in English?
+a: Creep resistance
+
+// @id 01MA4YTJG0M25916CNEZYQRY6N model=basic-example
+q: What is **quenching**?
+a: Cooling a hot metal **rapidly** by plunging it into water, oil or brine. It makes the metal harder and stronger but more brittle.
+e: Usually followed by tempering to get back some toughness.
+
+// @id 01MA4YTJG0EKCMKVRKRM8PCP0W model=basic-example
+q: What is **hartowanie** in English?
+a: Quenching
