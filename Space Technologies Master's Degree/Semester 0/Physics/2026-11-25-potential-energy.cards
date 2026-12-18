@@ -1,1 +1,65 @@
-// TODO
+// @id 01MA50AEPDSS6YATYW2ATV84S4 model=basic-example
+q: Potential energy is...
+a: Energy stored in the configuration (relative positions) of interacting objects.
+
+// @id 01MA50AEPDQ87AT5BHRPMZ12YH model=basic-example
+q: Change in potential energy is defined as...
+a: $$\Delta U = -W_c$$
+Minus the work done by the conservative force.
+
+// @id 01MA50AEPDMJ2TX8H7RQPAD0R6 model=basic-example
+q: Force from potential energy (1D) is...
+a: $$F_x = -\frac{dU}{dx}$$
+e: The force points downhill on the $U(x)$ graph.
+
+// @id 01MA50AEPDTTP4HK753JPDP8ZG model=basic-example
+q: Gravitational potential energy near Earth's surface is...
+a: $$U_g = mgy$$
+$y$ is the height (pointing up).
+
+// @id 01MA50AEPDE2MNXN3PY36PPH6K model=basic-example
+q: A force is conservative when its work...
+a: Depends only on the start and end points, not on the path.
+e: Gravity and springs are conservative, friction is not.
+
+// @id 01MA50AEPDH56T7M8346YK9GQ6 model=basic-example
+q: Work of a conservative force around a closed path is...
+a: Zero.
+
+// @id 01MA50AEPD42RSJGB02QS8YDWD model=basic-example
+q: Mechanical energy is...
+a: $$E_{mech} = K + U$$
+
+// @id 01MA50AEPDWKKBAC3NTNPJT87G model=basic-example
+q: Mechanical energy is conserved when...
+a: Only conservative forces do work.
+$$K_i + U_i = K_f + U_f$$
+
+// @id 01MA50AEPDX28SVTHVJX4GM4YE model=basic-example
+q: Friction converts mechanical energy into...
+a: Internal (thermal) energy. Total energy is still conserved.
+
+// @id 01MA50AEPD4DQ14YF26B1XVQE9 model=basic-example
+q: Total energy of a system changes only by...
+a: Work done on it from outside and heat transferred into it.
+$$\Delta E = W_{ext} + Q$$
+
+// @id 01MA50AEPD9HYH3BJ9994EKPX1 model=basic-example
+q: Elastic potential energy of a spring is...
+a: $$U_s = \frac{1}{2}k_s x^2$$
+$x$ is the stretch or compression from the relaxed length.
+
+// @id 01MA50AEPDH3WJMTD51HC30YEW model=basic-example
+q: Equilibrium extension of a mass hanging on a vertical spring is...
+a: $$y_{eq} = \frac{mg}{k_s}$$
+e: Spring force balances gravity: $k_s y_{eq} = mg$.
+
+// @id 01MA50AEPDTWVXJGHYJB9FBRDD model=basic-example
+q: A mass released from rest on a relaxed vertical spring drops at most...
+a: $$y_{max} = \frac{2mg}{k_s}$$
+Twice the equilibrium extension.
+
+// @id 01MA50AEPDSHW0V7KVR1X03TNK model=basic-example
+q: A spring compressed by $x$ launches a mass straight up with no losses. Its maximum height is...
+a: $$h = \frac{k_s x^2}{2mg}$$
+e: All spring energy becomes gravitational: $\frac{1}{2}k_s x^2 = mgh$.
