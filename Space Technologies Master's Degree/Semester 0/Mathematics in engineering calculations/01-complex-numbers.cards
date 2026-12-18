@@ -1,6 +1,6 @@
 // @id 01M5AVRFY3WQRQT33NP337X2VK model=basic-example
 q: Complex numbers are defined as..
-a: $$\mathbb{C} = \left\{a + ib: a,b \in \mathbb{R}\right\}$$ where $i^2 = -1$
+a: $$\mathb{C} = \left\{a + ib: a,b \in \mathbb{R}\right\}$$ where $i^2 = -1$
 
 // @id 01M5AVRFY393X61S3M4H6P7ETS model=cloze
 q: In mathematics, the ==complex conjugate ($\bar{z}$) of a complex number ($z$)== is the number with an equal real part and an imaginary part equal in magnitude but with opposite sign.
