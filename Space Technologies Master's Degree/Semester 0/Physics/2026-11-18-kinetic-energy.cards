@@ -1,1 +1,40 @@
 // TODO
+
+// @id 01MA4V42DNQW7YEDC56V314FTQ model=basic-example
+q: Kinetic energy is defined as...
+a: $K=\frac{1}{2}mv^2=\frac{1}{2}m(v_x^2+v_y^2+v_z^2)$
+
+// @id 01MA4V42DN0Q55EJ26FT1VGJTG model=basic-example
+q: What is a **joule** (J) and how is it expressed in SI base units?
+a: The SI unit of energy and work: the work done by a force of 1 N acting through a displacement of 1 m.
+$$1\,\mathrm{J} = 1\,\mathrm{N\,m} = 1\,\mathrm{kg\,m^2\,s^{-2}}$$
+
+// @id 01MA4V42DN0SQ7DWFB4WNV5ZCM model=cloze
+q: For equal energy, unequal mass case, the velocity can be calculated using the equation derived from energy definition: ==$v=\sqrt{2K/m}$==
+
+// @id 01MA4V42DN1RAE7GGMMZTV69P1 model=basic-example
+q: Work done by a force on a particle is defined as...
+a: For a constant force:
+$$W = \boldsymbol{F}\cdot\Delta\boldsymbol{r} = F\,\Delta r\cos\theta = F_x\Delta x + F_y\Delta y + F_z\Delta z$$
+For a variable force:
+$$W = \int_{\boldsymbol{r}_i}^{\boldsymbol{r}_f} \boldsymbol{F}\cdot d\boldsymbol{r}$$
+e: $\theta$ is the angle between the force and the displacement of its application point. Work is positive along the force, zero for perpendicular displacement and negative against the force.
+
+// @id 01MA4V42DNZFT98JE6TPQP4HB8 model=basic-example
+q: Net work done on a particle is...
+a: The sum of the work done by every force acting on it, which equals its change in kinetic energy (work–kinetic energy theorem):
+$$W_{net} = \sum_i W_i = \sum_i \int \boldsymbol{F}_i\cdot d\boldsymbol{r} = K_f - K_i$$
+e: Work by a single force (e.g. a cable) is not the net work: a rolling resistance doing negative work reduces the total.
+
+// @id 01MA4V42DNREBCH91QTY7XE60F model=basic-example
+q: The force exerted by an ideal spring (Hooke's law) is...
+a: $$\boldsymbol{F}_s = -k_s x\,\hat{\boldsymbol{\imath}}$$
+$x$ is the signed extension from the relaxed length ($x>0$ stretched, $x<0$ compressed) and $k_s$ is the spring constant in N/m.
+e: The minus sign makes it a restoring force: it always points back toward the relaxed position.
+
+// @id 01MA4V42DNSXZERH1DTFY6EG46 model=basic-example
+q: Power is defined as...
+a: $$P = \frac{dW}{dt} = \boldsymbol{F}\cdot\boldsymbol{v}$$
+Average power: $P_{av} = \frac{W}{\Delta t}$
+e: Unit: watt, $1\,\mathrm{W} = 1\,\mathrm{J/s}$. Parallel force and velocity give positive power, opposite give negative, perpendicular give zero.
+
