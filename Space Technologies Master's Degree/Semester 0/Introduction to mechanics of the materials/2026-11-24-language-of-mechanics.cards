@@ -1,1 +1,9 @@
-// TODO: normal vector of a plane
+// @id 01MA4W1M781AGV116W86P4Q5G9 model=cloze
+q: A ==normal vector== of a plane is a vector perpendicular to every vector lying in that plane.
+e: It fixes the plane's orientation. In mechanics it describes how a cut or surface is oriented, e.g. a cross-section.
+[image:media/plane-normal-vector.png]
+
+// @id 01MA4W1M78XB28678ATVHNKW48 model=basic-example
+q: The unit normal vector of a plane is...
+a: $$\hat{n} = \frac{\vec{n}}{|\vec{n}|} = \frac{\vec{n}}{\sqrt{n_x^2 + n_y^2 + n_z^2}}$$
+e: $-\hat{n}$ is also a unit normal. The two point to opposite sides of the plane.

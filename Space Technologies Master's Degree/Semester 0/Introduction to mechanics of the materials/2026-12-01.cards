@@ -1,1 +1,28 @@
-// TODO: nabla operator
+// @id 01MA4W1M785ZJV9AWS9PMT52B0 model=basic-example
+q: The nabla operator is defined as...
+a: $$\nabla = \frac{\partial}{\partial x}\hat{x} + \frac{\partial}{\partial y}\hat{y} + \frac{\partial}{\partial z}\hat{z} = \left[\frac{\partial}{\partial x},\ \frac{\partial}{\partial y},\ \frac{\partial}{\partial z}\right]$$
+e: A vector differential operator. It means nothing alone; it acts on a scalar or vector field.
+
+// @id 01MA4W1M78TH0MZ7DNFTDWHYFY model=basic-example
+q: The gradient of a scalar field $f$ is...
+a: $$\nabla f = \left[\frac{\partial f}{\partial x},\ \frac{\partial f}{\partial y},\ \frac{\partial f}{\partial z}\right]$$
+scalar field → vector field
+e: Points in the direction of the steepest increase of $f$; its magnitude is that rate of increase. It is perpendicular to surfaces of constant $f$.
+
+// @id 01MA4W1M7813EAR8NWREHFM492 model=basic-example
+q: The divergence of a vector field $\vec{F}$ is...
+a: $$\nabla \circ \vec{F} = \frac{\partial F_x}{\partial x} + \frac{\partial F_y}{\partial y} + \frac{\partial F_z}{\partial z}$$
+vector field → scalar field
+e: Measures how much the field flows out of a point (source $> 0$, sink $< 0$).
+
+// @id 01MA4W1M785019DMZ5SPB6XH8T model=basic-example
+q: The curl (rotation) of a vector field $\vec{F}$ is...
+a: $$\nabla \times \vec{F} = \begin{vmatrix} \hat{x} & \hat{y} & \hat{z} \\ \frac{\partial}{\partial x} & \frac{\partial}{\partial y} & \frac{\partial}{\partial z} \\ F_x & F_y & F_z \end{vmatrix} = \left[\frac{\partial F_z}{\partial y} - \frac{\partial F_y}{\partial z},\ \frac{\partial F_x}{\partial z} - \frac{\partial F_z}{\partial x},\ \frac{\partial F_y}{\partial x} - \frac{\partial F_x}{\partial y}\right]$$
+vector field → vector field
+e: Measures how much the field swirls around a point. Also written $\mathrm{rot}\,\vec{F}$.
+
+// @id 01MA4W1M78HZ6ZWW3S4CSNCNSS model=basic-example
+q: The Laplace operator (Laplacian) is...
+a: $$\Delta f = \nabla^2 f = \nabla \circ \nabla f = \frac{\partial^2 f}{\partial x^2} + \frac{\partial^2 f}{\partial y^2} + \frac{\partial^2 f}{\partial z^2}$$
+scalar field → scalar field
+e: The divergence of the gradient.
